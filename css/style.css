@@ -1,0 +1,7 @@
+body { font-family: Arial; background: #f9f9f9; color:#333; margin:0; }
+header { background:#fff; border-bottom:1px solid #ddd; padding:20px; }
+header nav a { margin-right:10px; }
+main { width:90%; max-width:800px; margin:20px auto; }
+
+.post { background:#fff; padding:20px; margin-bottom:20px; border-radius:6px; }
+.post h2 { margin-top:0; }

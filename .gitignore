@@ -1,0 +1,9 @@
+# Ignore config and sensitive files
+includes/db.php
+
+# Ignore system files
+.DS_Store
+
+# Ignore vendor or temp
+vendor/
+*.log
